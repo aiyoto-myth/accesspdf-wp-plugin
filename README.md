@@ -46,8 +46,12 @@ AccessPDF performs fast automated structural pre-checks only — it is **not** a
 ## Companion Tools by Sam's Bench
 
 - **Free Zero-Upload Web Checker**: Drag-and-drop PDF pre-checks directly in your browser at **[samsbench.com/pdf-accessibility-checker](https://samsbench.com/pdf-accessibility-checker/)** (100% browser-local, nothing uploaded).
+- **Free PDF Accessibility Micro-Tools**:
+  - **[ADA Title II PDF Triage Checklist & Budget Estimator](https://samsbench.com/pdf-accessibility-checker/ada-title-ii-pdf-triage-checklist/)** — plan 2026–2027 municipal/public-entity remediation priorities and costs.
+  - **[PDF/UA `/StructTreeRoot` Binary Inspector](https://samsbench.com/pdf-accessibility-checker/pdf-ua-structtreeroot-inspector/)** — inspect raw catalog flags (`/StructTreeRoot`, `/MarkInfo`, `/Lang`, `/ViewerPreferences`) locally without Acrobat.
+  - **[PAC 2024 Alternative for Mac, Linux & Chromebook](https://samsbench.com/pdf-accessibility-checker/vs-pac-2024-mac/)** — side-by-side comparison and browser-local pre-checker for non-Windows teams.
 - **CI / CLI & GitHub Action (MIT)**: Check PDFs automatically in pull requests with [`aiyoto-myth/pdf-ua-precheck`](https://github.com/aiyoto-myth/pdf-ua-precheck).
-- **AccessPDF Chrome Extension (Pro $29/mo)**: Audit any live website page + every linked PDF on the page in one click, with agency white-label PDF/HTML reports and remediation cost estimates → **[samsbench.com/pdf-accessibility-checker](https://samsbench.com/pdf-accessibility-checker/)**.
+- **AccessPDF Chrome Extension (Pro $29/mo or $249/yr) & Agency Suite ($45/mo)**: Audit any live website page + every linked PDF on the page in one click with agency white-label HTML/PDF reports and remediation cost estimates — or bundle AccessPDF Pro + ConsentProof Pro in the **$45/mo Agency Suite** (saves $13/mo) → **[samsbench.com/pdf-accessibility-checker](https://samsbench.com/pdf-accessibility-checker/)**.
 
 ## License
 

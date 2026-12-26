@@ -1,0 +1,241 @@
+.accesspdf-wrap {
+  max-width: 1240px;
+}
+
+.accesspdf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.accesspdf-plan-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  vertical-align: middle;
+  margin-left: 6px;
+}
+
+.accesspdf-plan-tag.is-free {
+  background: #DCFCE7;
+  color: #15803D;
+}
+
+.accesspdf-subtitle {
+  margin: 4px 0 0;
+  color: #475569;
+}
+
+.accesspdf-header-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.accesspdf-progress-wrap {
+  background: #FFFFFF;
+  border: 1px solid #BFDBFE;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+}
+
+.accesspdf-progress-wrap.hidden {
+  display: none;
+}
+
+.accesspdf-progress-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #1E3A8A;
+}
+
+.accesspdf-progress-track {
+  width: 100%;
+  height: 10px;
+  background: #E2E8F0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.accesspdf-progress-bar {
+  width: 0;
+  height: 100%;
+  background: #1D4ED8;
+  transition: width 0.2s ease;
+}
+
+.accesspdf-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.accesspdf-kpi {
+  background: #FFFFFF;
+  border: 1px solid #DCDCDE;
+  border-radius: 6px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.accesspdf-kpi .kpi-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748B;
+}
+
+.accesspdf-kpi .kpi-val {
+  font-size: 26px;
+  line-height: 1.25;
+  margin: 4px 0 2px;
+}
+
+.accesspdf-kpi .kpi-val.ok { color: #15803D; }
+.accesspdf-kpi .kpi-val.warn { color: #B45309; }
+.accesspdf-kpi .kpi-val.fail { color: #B91C1C; }
+
+.accesspdf-kpi .kpi-sub {
+  font-size: 12px;
+  color: #64748B;
+}
+
+.accesspdf-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.accesspdf-filter-pill {
+  text-decoration: none;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #334155;
+  font-weight: 600;
+  font-size: 12.5px;
+}
+
+.accesspdf-filter-pill.is-active {
+  background: #1D4ED8;
+  border-color: #1D4ED8;
+  color: #FFFFFF;
+}
+
+.accesspdf-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge-pass { background: #DCFCE7; color: #15803D; }
+.badge-warn, .badge-encrypted { background: #FEF3C7; color: #B45309; }
+.badge-fail, .badge-unreachable { background: #FEE2E2; color: #B91C1C; }
+.badge-unscanned { background: #E2E8F0; color: #475569; }
+
+.accesspdf-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.accesspdf-chips .chip {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid #E2E8F0;
+  background: #F8FAFC;
+}
+
+.accesspdf-chips .chip-ok { background: #F0FDF4; border-color: #BBF7D0; color: #15803D; }
+.accesspdf-chips .chip-bad { background: #FEF2F2; border-color: #FECACA; color: #B91C1C; }
+.accesspdf-chips .chip-warn { background: #FFFBEB; border-color: #FDE68A; color: #B45309; }
+
+.accesspdf-issue-list {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.accesspdf-issue-list li {
+  margin-bottom: 3px;
+}
+
+.accesspdf-ok-text {
+  color: #15803D;
+  font-weight: 600;
+}
+
+.accesspdf-empty {
+  background: #FFFFFF;
+  border: 1px solid #DCDCDE;
+  border-radius: 6px;
+  padding: 24px;
+  text-align: center;
+  color: #475569;
+}
+
+.accesspdf-card {
+  background: #FFFFFF;
+  border: 1px solid #DCDCDE;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin-top: 18px;
+}
+
+.accesspdf-card h2 {
+  margin-top: 0;
+  font-size: 15px;
+}
+
+.accesspdf-inline-form {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.accesspdf-inline-form label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.accesspdf-footer-note {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #F8FAFC;
+  border: 1px solid #DCDCDE;
+  border-radius: 6px;
+  font-size: 12.5px;
+  color: #475569;
+}
+
+.accesspdf-footer-note p {
+  margin: 4px 0;
+}
+
+@media (max-width: 900px) {
+  .accesspdf-kpis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
